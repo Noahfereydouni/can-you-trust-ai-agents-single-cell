@@ -19,7 +19,7 @@ You don't need to code to follow the lessons. If you want to rerun things yourse
 | # | Lesson | Release |
 |---|---|---|
 | 1 | [What an AI agent actually does in an analysis](lessons/01-what-an-agent-does/README.md) | 23 December 2026 |
-| 2 | QC and filtering | 30 December 2026 |
+| 2 | [QC and filtering](lessons/02-qc-and-filtering/README.md) | 30 December 2026 |
 | 3 | Clustering and cell type annotation | 6 January 2027 |
 | 4 | Differential expression | 13 January 2027 |
 | 5 | Citations and methods text | 20 January 2027 |
@@ -30,8 +30,8 @@ New lessons are added every Wednesday.
 ## What is in this repository
 
 - `lessons/` one folder per lesson, each with the lesson (`README.md`), my detailed review (`review.md`) and a checklist (`checklist.md`)
-- `agent_runs/` (added with Lesson 2) everything each agent produced, unedited: its final answer, its own log of decisions and errors, every script it ran (failed versions included), its figures and its tables
-- `reviewer_checks/` (added with Lesson 2) the code for every check I ran on the agents' work, so you can repeat my review
+- `agent_runs/` everything each agent produced, unedited: its final answer, its own log of decisions and errors, every script it ran (failed versions included), its figures and its tables
+- `reviewer_checks/` the code for every check I ran on the agents' work, so you can repeat my review
 - [audit_protocol.md](audit_protocol.md) how the agent runs were done: the data, the prompt and the rules
 
 ## Who this is for
